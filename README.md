@@ -43,7 +43,8 @@ pip install -r requirements.txt
 
 > [!TIP]
 > `pyenv local coding-test-python` writes/updates `.python-version` to point at the virtualenv, so just `cd`-ing into this directory will auto-activate it afterward (with `pyenv-virtualenv`'s shell integration enabled).
-
+> [!TIP]
+> Having the app setup and running locally and in an IDE you are comfortable using sets you up for success!
 Run server:
 ```bash
 python app.py
